@@ -1,8 +1,8 @@
 <div align="center">
-  <h1>Fahed Javed Khan</h1>
+  <h1>Fahed Khan</h1>
 </div>
 <div align="center">
-    <strong>Student | Developer | Contributor</strong>
+    <strong>Developer | Contributor | Mentor</strong>
 </div>
 
 <br>
@@ -69,6 +69,7 @@
 
 ### Experiences
 
+- Full Stack Developer Intern - R.U.D.R.A Cybersecurity (Dec 2025 - Feb 2026)
 - Software Developer Intern - DigiNomisma (Sep 2025 - Oct 2025)
 - Software Developer Intern - MMMOCL (Jan 2025 - Aug 2025)
 - Chairperson - Developers Club of TSEC (April 2024 - April 2025)
@@ -96,6 +97,8 @@
 
 ### Recognition
 
+- 🌟 **Leardership** Awardee @TSEC
+- 🌟 **Hall of Fame** Awardee @TSEC
 - 🌟 **Awarded by Principal** for TSEC App development
 - 🥇 **ML Track Winner** - Hakanova 6.0 by TCET
 - 🥇 **Winner** - TSEC Hacks, Mumbai
@@ -105,10 +108,13 @@
 
 <hr>
 <br>
+
+<!--
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=12fahed&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=12fahed&layout=compact&langs_count=7&theme=radical"/>
 </div>
+-->
 
 <hr>
 
