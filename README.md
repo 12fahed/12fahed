@@ -8,14 +8,8 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/12fahed">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
   <a href="https://linkedin.com/in/fahed-javed-khan">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/12fahed">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
   <a href="https://fahed-khan.vercel.app">
     <img src="https://img.shields.io/website?url=https://fahed-khan.vercel.app&up_message=Portfolio&style=for-the-badge&logo=website&logoColor=black" alt="Portfolio"/>
@@ -54,7 +48,7 @@
   <tr>
     <td><strong>Database:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,firebase,redis" alt="mysql,mongodb,firebase,redis" height="40"/>&nbsp;
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,firebase,redis,clickhouse" alt="mysql,mongodb,firebase,redis,clickhouse" height="40"/>&nbsp;
     </td>
   </tr>
   <tr>
@@ -69,6 +63,7 @@
 
 ### Experiences
 
+- Full Stack Developer Engineer - R.U.D.R.A Cybersecurity (June 2026 - Present)
 - Full Stack Developer Intern - R.U.D.R.A Cybersecurity (Dec 2025 - Feb 2026)
 - Software Developer Intern - DigiNomisma (Sep 2025 - Oct 2025)
 - Software Developer Intern - MMMOCL (Jan 2025 - Aug 2025)
@@ -105,17 +100,3 @@
 - 🥇 **Winner** - Rubix, TSEC Mumbai
 - 🥇 **Winner** - Hackoder 1.0, SAKEC Mumbai
 - 🏅 **Consolation Prize** - CodeSprint, St. Aloysius
-
-<hr>
-<br>
-
-<!--
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=12fahed&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=12fahed&layout=compact&langs_count=7&theme=radical"/>
-</div>
--->
-
-<hr>
-
-[![Fahed's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=12fahed&theme=react-dark)](https://github.com/12fahed)
