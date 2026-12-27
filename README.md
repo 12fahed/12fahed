@@ -30,31 +30,31 @@
   <tr>
     <td><strong>Programming Languages:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,java,py,js,ts,dart" alt="c,cpp,java,py,js,ts,dart" height="40"/>&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=c,cpp,java,python,javascript,typescript,dart&theme=dark" alt="c, cpp, java, python, javascript, typescript, dart">&nbsp;
     </td>
   </tr>
   <tr>
     <td><strong>Frontend:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,react,next,flutter" alt="html,css,react,next,flutter" height="40"/>&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=html,css,react,nextjs,flutter,tailwindcss&theme=dark" alt="html, css, react, nextjs, flutter, tailwindcss">&nbsp;
     </td>
   </tr>
   <tr>
     <td><strong>Backend:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,flask" alt="nodejs,express,flask" height="40"/>&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=nodejs,expressjs,flask,golang&theme=dark" alt="nodejs, expressjs, flask, golang">&nbsp;
     </td>
   </tr>
   <tr>
     <td><strong>Database:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,firebase,redis,clickhouse" alt="mysql,mongodb,firebase,redis,clickhouse" height="40"/>&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=mysql,mongodb,firebase,redis,clickhouse&theme=dark" alt="mysql, mongodb, firebase, redis, clickhouse">&nbsp;
     </td>
   </tr>
   <tr>
     <td><strong>Tools & Technologies:</strong></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,docker,aws,vercel,hasura" alt="git,github,docker,aws,vercel,hasura" height="40"/>&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=git,github,docker,aws,gcp,vercel&theme=dark" alt="git, github, docker, aws, gcp, vercel">&nbsp;
     </td>
   </tr>
 </table>
