@@ -54,7 +54,7 @@
   <tr>
     <td><strong>Tools & Technologies:</strong></td>
     <td>
-        <img src="https://skill-icons-free.vercel.app/api/icons?i=git,github,docker,aws,gcp,vercel&theme=dark" alt="git, github, docker, aws, gcp, vercel">&nbsp;
+        <img src="https://skill-icons-free.vercel.app/api/icons?i=git,github,docker,aws,gcp,vercel,hasura&theme=dark" alt="git, github, docker, aws, gcp, vercel, hasura">&nbsp;
     </td>
   </tr>
 </table>
