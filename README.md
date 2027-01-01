@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://fahedkhan.me?utm_source=github.com">
-    <img src="https://img.shields.io/website?url=fahedkhan.me?utm_source=github.com&up_message=Portfolio&style=for-the-badge&logo=website&logoColor=black" alt="Portfolio"/>
+    <img src="https://img.shields.io/website?url=https://fahedkhan.me?utm_source=github.com&up_message=Portfolio&style=for-the-badge&logo=website&logoColor=black" alt="Portfolio"/>
   </a>
   <a href="https://medium.com/@12fahed">
     <img src="https://img.shields.io/badge/Medium-100000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
