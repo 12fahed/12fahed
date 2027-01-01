@@ -8,7 +8,7 @@
 <br>
 
 <div align="center">
-  <a href="https://linkedin.com/in/fahed-javed-khan">
+  <a href="https://www.linkedin.com/in/fahed-khan-13b11025b">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://fahedkhan.me?utm_source=github.com">
